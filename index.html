@@ -1,0 +1,61 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width,initial-scale=1" />
+<title>UNHINGED CHAOS — QUADRUPLE EDITION</title>
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+<header class="topbar">
+  <div class="pill">⚠️ QUADRUPLE CHAOS EDITION — PROCEED IF YOU OWN A STRONG BROWSER</div>
+</header>
+
+<div id="ad" class="ad-banner">🚨 DON'T TAKE THIS SERIOUSLY — FOR LAUGHS ONLY 🚨</div>
+
+<main>
+  <h1 id="title">WELCOME TO THE MAX CHAOS ZONE</h1>
+  <div id="player" class="player-placeholder"></div>
+
+  <div id="controls" class="controls">
+    <button class="bigbtn spin" id="nextBtn">SPAWN VIDEO (RANDOM)</button>
+    <button class="bigbtn" id="moreVideos">MULTI-IFRAMES</button>
+    <button class="bigbtn" id="confettiBtn">RAIN CONFETTI</button>
+    <button class="bigbtn" id="soundBtn">TOGGLE SOUND</button>
+    <button class="bigbtn red" id="maxBtn">MAX OUT EVERYTHING</button>
+  </div>
+
+  <section id="marquees" class="marquees">
+    <div class="marquee">BREAKING: EVERYTHING IS BROKEN — GLITCH IN 3..2..1</div>
+    <div class="marquee">PIKACHU LICENSE? WHEN V100? — JFF4EVER</div>
+    <div class="marquee">LITHUANIA IS WATCHING • SPAM • PIZZA</div>
+  </section>
+</main>
+
+<!-- mini games area -->
+<div id="games">
+  <div class="minigame" id="game_clicks">Clicks: <span id="clicks">0</span><button class="mini-btn" id="clicker">Click troll</button></div>
+  <div class="minigame" id="game_bombs">Bombs: <span id="bombs">0</span><button class="mini-btn" id="defuse">Defuse bomb</button></div>
+  <div class="minigame" id="game_run">Score: <span id="score">0</span><button class="mini-btn" id="runBtn">Catch me</button></div>
+  <div class="minigame" id="game_ducks">Ducks hit: <span id="ducks">0</span><button class="mini-btn" id="spawnDucks">Spawn ducks</button></div>
+</div>
+
+<!-- chat -->
+<div id="chatbox">
+  <div id="chatlog">SYSTEM: Hello chaotic friend.<br></div>
+  <input id="chatinput" placeholder="say dumb shit..." />
+</div>
+
+<!-- canvas layers -->
+<canvas id="confettiCanvas"></canvas>
+<canvas id="matrix"></canvas>
+
+<!-- trail layer -->
+<div id="trailLayer"></div>
+
+<!-- floating container for gifs/texts -->
+<div id="floating"></div>
+
+<script src="js/app.js"></script>
+</body>
+</html>

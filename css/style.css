@@ -1,0 +1,47 @@
+:root{
+  --bg1:#ff0055; --bg2:#00ffe1; --accent:#ffea00; --neon:#00ff6a;
+}
+*{box-sizing:border-box}
+html,body{height:100%;margin:0;font-family:'Comic Sans MS', 'Segoe UI', sans-serif;overflow:hidden;
+  background:linear-gradient(120deg,var(--bg1),#ff00ff,var(--bg2),#00aaff);background-size:400% 400%;animation:bgAnim 10s linear infinite;color:#0f0}
+@keyframes bgAnim{0%{background-position:0% 0%}25%{background-position:50% 50%}50%{background-position:100% 100%}75%{background-position:50% 50%}100%{background-position:0% 0%}}
+
+.topbar{position:fixed;left:0;right:0;top:8px;z-index:9999;text-align:center}
+.pill{display:inline-block;padding:8px 14px;border-radius:999px;background:rgba(0,0,0,0.25);backdrop-filter:blur(6px);font-weight:900;color:#fff}
+
+.ad-banner{position:fixed;top:48px;left:0;right:0;text-align:center;padding:8px;font-weight:900;z-index:9998;background:linear-gradient(90deg,#ff4444,#ff00ff);color:#fff;box-shadow:0 6px 40px rgba(0,0,0,0.4)}
+
+main{display:flex;flex-direction:column;align-items:center;padding-top:120px;gap:8px}
+h1#title{font-size:44px;margin:0;color:#ff0044;text-shadow:0 8px 0 #ffee55,0 0 30px rgba(255,0,255,0.6);transform:rotate(-2deg);animation:shake 0.25s infinite linear}
+@keyframes shake{0%{transform:rotate(-2deg)}50%{transform:rotate(2deg)}100%{transform:rotate(-2deg)}}
+
+.player-placeholder{width:86vw;max-width:1100px;height:60vh;max-height:620px;border:10px dashed rgba(255,255,255,0.12);box-shadow:0 0 80px rgba(255,0,255,0.2);border-radius:10px;overflow:hidden;background:#000;position:relative}
+
+.controls{display:flex;gap:10px;flex-wrap:wrap;justify-content:center;margin-top:6px}
+.bigbtn{padding:12px 18px;border-radius:14px;background:linear-gradient(180deg,#ffe55a,#ff8f8f);border:3px solid rgba(0,0,0,0.2);cursor:pointer;font-weight:900}
+.spin{animation:spin 2s linear infinite}
+@keyframes spin{100%{transform:rotate(360deg)}}
+
+.marquees{width:100%;overflow:hidden;margin-top:6px;display:flex;flex-direction:column;gap:6px;align-items:center}
+.marquee{width:92vw;max-width:1200px;padding:6px 12px;border-radius:12px;background:rgba(0,0,0,0.25);font-weight:900;color:#fff;animation:marq 8s linear infinite}
+@keyframes marq{0%{transform:translateX(-100%)}50%{transform:translateX(0%)}100%{transform:translateX(100%)}}
+
+#games{position:fixed;left:12px;bottom:12px;display:flex;gap:10px;z-index:1000}
+.minigame{background:rgba(0,0,0,0.6);border:2px solid var(--neon);padding:8px;width:200px;color:var(--neon);font-weight:900;border-radius:10px}
+.mini-btn{display:block;width:100%;margin-top:8px;padding:8px;border-radius:8px;background:#ffcc00;color:#000;border:2px solid #ff0055;cursor:pointer;font-weight:900}
+
+#chatbox{position:fixed;right:12px;bottom:12px;width:320px;height:320px;background:rgba(0,0,0,0.7);border:3px solid #00ff6a;color:#b6ffbd;border-radius:12px;display:flex;flex-direction:column;z-index:1000}
+#chatlog{flex:1;padding:10px;overflow:auto;font-family:monospace}
+#chatinput{border:none;padding:10px;background:transparent;color:inherit;outline:none}
+
+canvas{position:fixed;left:0;top:0;pointer-events:none}
+
+#trailLayer{position:fixed;left:0;top:0;width:100%;height:100%;pointer-events:none;z-index:9997}
+
+/* floating gifs and texts */
+#floating{position:fixed;left:0;top:0;width:100%;height:100%;pointer-events:none;z-index:50}
+.flying-gif{position:absolute;mix-blend-mode:screen;border-radius:6px;box-shadow:0 8px 30px rgba(0,0,0,0.6)}
+.flying-text{position:absolute;font-weight:900;text-shadow:0 2px 2px rgba(0,0,0,0.6)}
+
+/* small responsive */
+@media (max-width:700px){h1#title{font-size:28px} .player-placeholder{height:40vh} .minigame{width:160px} #chatbox{width:260px;height:260px}}
